@@ -4,11 +4,6 @@
 **Tools:** Python, Pandas, Matplotlib  
 
 
----
-
-## Business Problem
-Procurement teams manage dozens of vendors but lack a standardised, objective way to rank and compare them. Decisions are often gut-feel based — leading to over-reliance on underperforming vendors and missed savings opportunities.
-
 ## What I Built
 A weighted vendor scoring system that evaluates 12 vendors across 5 dimensions and classifies them into actionable tiers.
 
@@ -34,8 +29,6 @@ A weighted vendor scoring system that evaluates 12 vendors across 5 dimensions a
 - Metric breakdown comparison for top 4 vendors
 - Classification distribution across the portfolio
 
-## Business Insight
-> Vendors in the "Under Review" tier with high annual spend represent the highest risk to supply continuity. Immediate performance improvement plans or vendor replacement should be initiated.
 
 ## How to Run
 ```bash
